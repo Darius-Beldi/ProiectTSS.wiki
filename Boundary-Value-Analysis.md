@@ -25,6 +25,7 @@ The boundaries are based on the input string's length:
 - ```1 char```
 - ```a typical length```
 - ```very long length``` 
+
 All the tests passed!
 
 # Function 2 : User.UpdateCards(List<Card> _cards)
