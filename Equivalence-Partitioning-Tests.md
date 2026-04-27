@@ -1,4 +1,4 @@
-# Function 1 
+# Function 1 : AuthenticationService.Crypt(String input)
  A function that takes a string and hashes it for security using MD5 algorithm.
 ```
 public static String Crypt(String input) throws NoSuchAlgorithmException {
@@ -23,7 +23,7 @@ public static String Crypt(String input) throws NoSuchAlgorithmException {
 
 This function is passing both tests
 
-# Function 2 
+# Function 2 : Card.Card(Integer idUser, String cardName)
 A constructor for the class Models.Card  
 ```
 public Card(Integer _idUser, String _CardName) throws SQLException, NoSuchAlgorithmException {
