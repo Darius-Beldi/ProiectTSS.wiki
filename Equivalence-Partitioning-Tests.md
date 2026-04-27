@@ -24,7 +24,7 @@ public static String Crypt(String input) throws NoSuchAlgorithmException {
 This function is passing both tests
 
 # Function 2 
-## Card Constructor 
+A constructor for the class Models.Card  
 ```
 public Card(Integer _idUser, String _CardName) throws SQLException, NoSuchAlgorithmException {
         generatedIdCard += 1;
