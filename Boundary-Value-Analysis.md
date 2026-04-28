@@ -1,6 +1,6 @@
 # Function 1 : User.Crypt(String input)
 A function that takes a string and hashes it using MD5.
-```
+```java
 public static String Crypt(String input) throws NoSuchAlgorithmException {
         MessageDigest md = MessageDigest.getInstance("MD5");
         md.update(input.getBytes());
@@ -30,7 +30,7 @@ All the tests passed!
 
 # Function 2 : User.UpdateCards(List<Card> _cards)
 A function that updates the user's cards list.
-```
+```java
 public void UpdateCards(List<Card> _cards){
         cards = _cards;
     }
