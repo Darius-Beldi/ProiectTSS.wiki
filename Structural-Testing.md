@@ -81,5 +81,20 @@ All those test for when the if clauses are ```false``` and go to line 30, ```ret
 
 
 ## 3) Conditional Coverage 
+This function checks if the User object has any of the string fields ```null```
+```java 
+ public boolean isNull(){
+        if (FirstName == null || LastName == null || BirthDate == null || Email == null || Password == null)
+            return true;
+        else
+            return false;
+    }
+```
 
-///todo
+The conditional coverage tests are the following : 
+- ```testIsNullAllFieldsPresent()```
+- ```testIsNullFirstNameNull()```
+- ```testIsNullLastNameNull()```
+- ```testIsNullBirthDateNull()```
+- ```testIsNullEmailNull()```
+- ```testIsNullPasswordNull()```
