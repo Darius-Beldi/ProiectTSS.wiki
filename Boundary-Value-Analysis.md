@@ -1,5 +1,5 @@
 # Function 1 : User.Crypt(String input)
-A function that takes a string and hashes it using MD5.
+A method that, given a string, hashes it using the MD5 algorithm.
 ```java
 public static String Crypt(String input) throws NoSuchAlgorithmException {
         MessageDigest md = MessageDigest.getInstance("MD5");
